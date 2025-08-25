@@ -1,1 +1,4 @@
 # D121231039-MOBILE2025-W1
+
+Nama: Rebel Leony Dy Agustia Djokja
+NIM: D121231039
